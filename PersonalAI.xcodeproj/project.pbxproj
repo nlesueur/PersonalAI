@@ -14,6 +14,7 @@
 		15EE567B2E8B6A6300FDB439 /* PersonalAITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EE567A2E8B6A6300FDB439 /* PersonalAITests.swift */; };
 		15EE56852E8B6A6300FDB439 /* PersonalAIUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EE56842E8B6A6300FDB439 /* PersonalAIUITests.swift */; };
 		15EE56872E8B6A6300FDB439 /* PersonalAIUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EE56862E8B6A6300FDB439 /* PersonalAIUITestsLaunchTests.swift */; };
+		15EE56942E8B6BD100FDB439 /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EE56932E8B6BD100FDB439 /* ChatViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +45,7 @@
 		15EE56802E8B6A6300FDB439 /* PersonalAIUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PersonalAIUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		15EE56842E8B6A6300FDB439 /* PersonalAIUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalAIUITests.swift; sourceTree = "<group>"; };
 		15EE56862E8B6A6300FDB439 /* PersonalAIUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalAIUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		15EE56932E8B6BD100FDB439 /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,6 +100,7 @@
 				15EE566B2E8B6A6100FDB439 /* ContentView.swift */,
 				15EE566D2E8B6A6300FDB439 /* Assets.xcassets */,
 				15EE566F2E8B6A6300FDB439 /* Preview Content */,
+				15EE56932E8B6BD100FDB439 /* ChatViewModel.swift */,
 			);
 			path = PersonalAI;
 			sourceTree = "<group>";
@@ -258,6 +261,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				15EE566C2E8B6A6100FDB439 /* ContentView.swift in Sources */,
+				15EE56942E8B6BD100FDB439 /* ChatViewModel.swift in Sources */,
 				15EE566A2E8B6A6100FDB439 /* PersonalAIApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -422,13 +426,16 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"PersonalAI/Preview Content\"";
+				DEVELOPMENT_TEAM = 3L7V8HKLF6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.3;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -450,13 +457,16 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"PersonalAI/Preview Content\"";
+				DEVELOPMENT_TEAM = 3L7V8HKLF6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.3;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
