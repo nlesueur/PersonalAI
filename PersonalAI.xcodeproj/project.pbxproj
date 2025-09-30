@@ -1,0 +1,587 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		15EE566A2E8B6A6100FDB439 /* PersonalAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EE56692E8B6A6100FDB439 /* PersonalAIApp.swift */; };
+		15EE566C2E8B6A6100FDB439 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EE566B2E8B6A6100FDB439 /* ContentView.swift */; };
+		15EE566E2E8B6A6300FDB439 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 15EE566D2E8B6A6300FDB439 /* Assets.xcassets */; };
+		15EE56712E8B6A6300FDB439 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 15EE56702E8B6A6300FDB439 /* Preview Assets.xcassets */; };
+		15EE567B2E8B6A6300FDB439 /* PersonalAITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EE567A2E8B6A6300FDB439 /* PersonalAITests.swift */; };
+		15EE56852E8B6A6300FDB439 /* PersonalAIUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EE56842E8B6A6300FDB439 /* PersonalAIUITests.swift */; };
+		15EE56872E8B6A6300FDB439 /* PersonalAIUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EE56862E8B6A6300FDB439 /* PersonalAIUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		15EE56772E8B6A6300FDB439 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 15EE565E2E8B6A6100FDB439 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 15EE56652E8B6A6100FDB439;
+			remoteInfo = PersonalAI;
+		};
+		15EE56812E8B6A6300FDB439 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 15EE565E2E8B6A6100FDB439 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 15EE56652E8B6A6100FDB439;
+			remoteInfo = PersonalAI;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		15EE56662E8B6A6100FDB439 /* PersonalAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PersonalAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		15EE56692E8B6A6100FDB439 /* PersonalAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalAIApp.swift; sourceTree = "<group>"; };
+		15EE566B2E8B6A6100FDB439 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		15EE566D2E8B6A6300FDB439 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		15EE56702E8B6A6300FDB439 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		15EE56762E8B6A6300FDB439 /* PersonalAITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PersonalAITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		15EE567A2E8B6A6300FDB439 /* PersonalAITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalAITests.swift; sourceTree = "<group>"; };
+		15EE56802E8B6A6300FDB439 /* PersonalAIUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PersonalAIUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		15EE56842E8B6A6300FDB439 /* PersonalAIUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalAIUITests.swift; sourceTree = "<group>"; };
+		15EE56862E8B6A6300FDB439 /* PersonalAIUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalAIUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		15EE56632E8B6A6100FDB439 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		15EE56732E8B6A6300FDB439 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		15EE567D2E8B6A6300FDB439 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		15EE565D2E8B6A6100FDB439 = {
+			isa = PBXGroup;
+			children = (
+				15EE56682E8B6A6100FDB439 /* PersonalAI */,
+				15EE56792E8B6A6300FDB439 /* PersonalAITests */,
+				15EE56832E8B6A6300FDB439 /* PersonalAIUITests */,
+				15EE56672E8B6A6100FDB439 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		15EE56672E8B6A6100FDB439 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				15EE56662E8B6A6100FDB439 /* PersonalAI.app */,
+				15EE56762E8B6A6300FDB439 /* PersonalAITests.xctest */,
+				15EE56802E8B6A6300FDB439 /* PersonalAIUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		15EE56682E8B6A6100FDB439 /* PersonalAI */ = {
+			isa = PBXGroup;
+			children = (
+				15EE56692E8B6A6100FDB439 /* PersonalAIApp.swift */,
+				15EE566B2E8B6A6100FDB439 /* ContentView.swift */,
+				15EE566D2E8B6A6300FDB439 /* Assets.xcassets */,
+				15EE566F2E8B6A6300FDB439 /* Preview Content */,
+			);
+			path = PersonalAI;
+			sourceTree = "<group>";
+		};
+		15EE566F2E8B6A6300FDB439 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				15EE56702E8B6A6300FDB439 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		15EE56792E8B6A6300FDB439 /* PersonalAITests */ = {
+			isa = PBXGroup;
+			children = (
+				15EE567A2E8B6A6300FDB439 /* PersonalAITests.swift */,
+			);
+			path = PersonalAITests;
+			sourceTree = "<group>";
+		};
+		15EE56832E8B6A6300FDB439 /* PersonalAIUITests */ = {
+			isa = PBXGroup;
+			children = (
+				15EE56842E8B6A6300FDB439 /* PersonalAIUITests.swift */,
+				15EE56862E8B6A6300FDB439 /* PersonalAIUITestsLaunchTests.swift */,
+			);
+			path = PersonalAIUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		15EE56652E8B6A6100FDB439 /* PersonalAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 15EE568A2E8B6A6300FDB439 /* Build configuration list for PBXNativeTarget "PersonalAI" */;
+			buildPhases = (
+				15EE56622E8B6A6100FDB439 /* Sources */,
+				15EE56632E8B6A6100FDB439 /* Frameworks */,
+				15EE56642E8B6A6100FDB439 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PersonalAI;
+			productName = PersonalAI;
+			productReference = 15EE56662E8B6A6100FDB439 /* PersonalAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+		15EE56752E8B6A6300FDB439 /* PersonalAITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 15EE568D2E8B6A6300FDB439 /* Build configuration list for PBXNativeTarget "PersonalAITests" */;
+			buildPhases = (
+				15EE56722E8B6A6300FDB439 /* Sources */,
+				15EE56732E8B6A6300FDB439 /* Frameworks */,
+				15EE56742E8B6A6300FDB439 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				15EE56782E8B6A6300FDB439 /* PBXTargetDependency */,
+			);
+			name = PersonalAITests;
+			productName = PersonalAITests;
+			productReference = 15EE56762E8B6A6300FDB439 /* PersonalAITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		15EE567F2E8B6A6300FDB439 /* PersonalAIUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 15EE56902E8B6A6300FDB439 /* Build configuration list for PBXNativeTarget "PersonalAIUITests" */;
+			buildPhases = (
+				15EE567C2E8B6A6300FDB439 /* Sources */,
+				15EE567D2E8B6A6300FDB439 /* Frameworks */,
+				15EE567E2E8B6A6300FDB439 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				15EE56822E8B6A6300FDB439 /* PBXTargetDependency */,
+			);
+			name = PersonalAIUITests;
+			productName = PersonalAIUITests;
+			productReference = 15EE56802E8B6A6300FDB439 /* PersonalAIUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		15EE565E2E8B6A6100FDB439 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					15EE56652E8B6A6100FDB439 = {
+						CreatedOnToolsVersion = 15.3;
+					};
+					15EE56752E8B6A6300FDB439 = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = 15EE56652E8B6A6100FDB439;
+					};
+					15EE567F2E8B6A6300FDB439 = {
+						CreatedOnToolsVersion = 15.3;
+						TestTargetID = 15EE56652E8B6A6100FDB439;
+					};
+				};
+			};
+			buildConfigurationList = 15EE56612E8B6A6100FDB439 /* Build configuration list for PBXProject "PersonalAI" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 15EE565D2E8B6A6100FDB439;
+			productRefGroup = 15EE56672E8B6A6100FDB439 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				15EE56652E8B6A6100FDB439 /* PersonalAI */,
+				15EE56752E8B6A6300FDB439 /* PersonalAITests */,
+				15EE567F2E8B6A6300FDB439 /* PersonalAIUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		15EE56642E8B6A6100FDB439 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15EE56712E8B6A6300FDB439 /* Preview Assets.xcassets in Resources */,
+				15EE566E2E8B6A6300FDB439 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		15EE56742E8B6A6300FDB439 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		15EE567E2E8B6A6300FDB439 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		15EE56622E8B6A6100FDB439 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15EE566C2E8B6A6100FDB439 /* ContentView.swift in Sources */,
+				15EE566A2E8B6A6100FDB439 /* PersonalAIApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		15EE56722E8B6A6300FDB439 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15EE567B2E8B6A6300FDB439 /* PersonalAITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		15EE567C2E8B6A6300FDB439 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15EE56872E8B6A6300FDB439 /* PersonalAIUITestsLaunchTests.swift in Sources */,
+				15EE56852E8B6A6300FDB439 /* PersonalAIUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		15EE56782E8B6A6300FDB439 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 15EE56652E8B6A6100FDB439 /* PersonalAI */;
+			targetProxy = 15EE56772E8B6A6300FDB439 /* PBXContainerItemProxy */;
+		};
+		15EE56822E8B6A6300FDB439 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 15EE56652E8B6A6100FDB439 /* PersonalAI */;
+			targetProxy = 15EE56812E8B6A6300FDB439 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		15EE56882E8B6A6300FDB439 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		15EE56892E8B6A6300FDB439 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		15EE568B2E8B6A6300FDB439 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PersonalAI/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = NL.PersonalAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		15EE568C2E8B6A6300FDB439 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"PersonalAI/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = NL.PersonalAI;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		15EE568E2E8B6A6300FDB439 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = NL.PersonalAITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PersonalAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PersonalAI";
+			};
+			name = Debug;
+		};
+		15EE568F2E8B6A6300FDB439 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = NL.PersonalAITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PersonalAI.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PersonalAI";
+			};
+			name = Release;
+		};
+		15EE56912E8B6A6300FDB439 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = NL.PersonalAIUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PersonalAI;
+			};
+			name = Debug;
+		};
+		15EE56922E8B6A6300FDB439 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = NL.PersonalAIUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = PersonalAI;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		15EE56612E8B6A6100FDB439 /* Build configuration list for PBXProject "PersonalAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15EE56882E8B6A6300FDB439 /* Debug */,
+				15EE56892E8B6A6300FDB439 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		15EE568A2E8B6A6300FDB439 /* Build configuration list for PBXNativeTarget "PersonalAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15EE568B2E8B6A6300FDB439 /* Debug */,
+				15EE568C2E8B6A6300FDB439 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		15EE568D2E8B6A6300FDB439 /* Build configuration list for PBXNativeTarget "PersonalAITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15EE568E2E8B6A6300FDB439 /* Debug */,
+				15EE568F2E8B6A6300FDB439 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		15EE56902E8B6A6300FDB439 /* Build configuration list for PBXNativeTarget "PersonalAIUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15EE56912E8B6A6300FDB439 /* Debug */,
+				15EE56922E8B6A6300FDB439 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 15EE565E2E8B6A6100FDB439 /* Project object */;
+}
